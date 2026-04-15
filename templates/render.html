@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Resultado</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='render.css') }}">
+</head>
+
+<body>
+    <main>
+        <h1>Resultado</h1>
+        <section class="item">
+            <p><span class="label">Producto:</span> {{ nombre }}</p>
+            <p><span class="label">Precio:</span> {{ precio }}</p>
+            <p class="resultado">{{ descripcionPrecio }}</p>
+        </section>
+        <a href="/">Volver</a>
+    </main>
+</body>
+
+</html>

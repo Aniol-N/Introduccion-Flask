@@ -2,12 +2,17 @@
 <html>
 <head>
     <title>Inicio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
 </head>
 <body>
-    <h1>Bienvenido</h1>
-    <form action="/saludo" method="post">
-        <input type="text" name="nombre" placeholder="Introduce tu nombre">
-        <button type="submit">Enviar</button>
-    </form>
+    <main>
+        <h1>Registro de producto</h1>
+        <p class="subtitle">Introduce nombre y precio para ver el resultado.</p>
+        <form action="/render" method="post">
+            <input type="text" name="nombre" placeholder="Producto" required>
+            <input type="number" name="precio" placeholder="Precio" required>
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
 </body>
 </html>
